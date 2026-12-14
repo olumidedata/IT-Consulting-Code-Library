@@ -1,0 +1,2 @@
+# Never publish real health-check reports (they contain computer names and results)
+HealthCheck_*.csv

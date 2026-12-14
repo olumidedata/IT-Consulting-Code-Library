@@ -1,0 +1,6 @@
+Name,Critical
+WinDefend,Yes
+Dnscache,Yes
+EventLog,Yes
+Spooler,No
+W32Time,No
